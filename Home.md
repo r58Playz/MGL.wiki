@@ -1,9 +1,15 @@
+
 # MC OpenGL commands (seen so far)
+
+This list will update as I find more OpenGL commands and more of them are implemented.
+
+Crossed out commands are implemented.
+
  * glPushMatrix
- * glClear
- * glGetError
- * glBindFramebuffer
- * glViewport
+ * ~~glClear~~
+ * ~~glGetError~~
+ * ~~glBindFramebuffer~~
+ * ~~glViewport~~*
  * glMatrixMode
  * glLoadIdentity
  * glOrtho
@@ -11,8 +17,8 @@
  * glLightfv
  * glLightModelfv
  * glPopMatrix
- * glEnable
- * glDisable
+ * ~~glEnable~~
+ * ~~glDisable~~
  * glVertexPointer
  * glEnableClientState
  * glColorPointer
@@ -21,15 +27,15 @@
  * glMultMatrixf
  * glColor4f
  * glRotatef
- * glDepthMask
- * glBindTexture
- * glClientActiveTexture
- * glTexCoordPointer
- * glColorMask
- * glBlendFuncSeparate
- * glBlendFunc
+ * ~~glDepthMask~~
+ * ~~glBindTexture~~
+ * ~~glClientActiveTexture~~
+ * ~~glTexCoordPointer~~
+ * ~~glColorMask~~
+ * ~~glBlendFuncSeparate~~
+ * ~~glBlendFunc~~
  * glScalef
- * glTexParameteri
- * glAlphaFunc
- * glActiveTexture
+ * ~~glTexParameteri~~
+ * ~~glAlphaFunc~~
+ * ~~glActiveTexture~~
  * glFogfv
