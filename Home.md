@@ -39,3 +39,5 @@ Crossed out commands are implemented.
  * ~~glAlphaFunc~~
  * ~~glActiveTexture~~
  * glFogfv
+
+*glViewport is not implemented properly
