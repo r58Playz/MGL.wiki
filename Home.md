@@ -5,6 +5,8 @@ This list will update as I find more OpenGL commands and more of them are implem
 
 Crossed out commands are implemented.
 
+Most of the remaining functions are from fixed-function OpenGL
+
  * glPushMatrix
  * ~~glClear~~
  * ~~glGetError~~
