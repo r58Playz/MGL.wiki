@@ -9,7 +9,7 @@ Crossed out commands are implemented.
  * ~~glClear~~
  * ~~glGetError~~
  * ~~glBindFramebuffer~~
- * ~~glViewport~~*
+ * ~~glViewport~~
  * glMatrixMode
  * glLoadIdentity
  * glOrtho
@@ -39,5 +39,3 @@ Crossed out commands are implemented.
  * ~~glAlphaFunc~~
  * ~~glActiveTexture~~
  * glFogfv
-
-*glViewport is not implemented properly
